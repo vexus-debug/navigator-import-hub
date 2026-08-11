@@ -1,0 +1,4 @@
+project_id = "ecztdooxfatgrupvoeas"
+
+[functions.track-case]
+verify_jwt = false
