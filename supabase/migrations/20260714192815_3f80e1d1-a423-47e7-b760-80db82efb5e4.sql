@@ -1,0 +1,2 @@
+ALTER TABLE public.ld_cases ADD COLUMN IF NOT EXISTS selected_teeth text;
+COMMENT ON COLUMN public.ld_cases.selected_teeth IS 'Comma-separated FDI tooth codes selected for this case (e.g. "11,12,21").';
